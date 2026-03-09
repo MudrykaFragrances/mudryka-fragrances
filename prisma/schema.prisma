@@ -1,0 +1,73 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Order {
+  id            String      @id @default(uuid())
+  createdAt     DateTime    @default(now())
+  firstName     String
+  lastName      String
+  email         String
+  address       String
+  zipCode       String
+  city          String
+  paymentMethod String
+  total         Float
+  status        String      @default("PENDING")
+  userId        String?
+  user          User?       @relation(fields: [userId], references: [id])
+  items         OrderItem[]
+}
+
+model User {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+  email     String   @unique
+  password  String
+  name      String
+  isAdmin   Boolean  @default(false)
+  orders    Order[]
+}
+
+model Product {
+  id          String   @id
+  name        String
+  subtitle    String
+  price       Float
+  category    String
+  description String
+  notes       String   // JSON stringified: {top: string[], heart: string[], base: string[]}
+  volume      String   // JSON stringified: string[]
+  featured    Boolean  @default(false)
+  mood        String
+  gradient    String
+}
+
+model OrderItem {
+  id        String @id @default(uuid())
+  order     Order  @relation(fields: [orderId], references: [id])
+  orderId   String
+  productId String
+  name      String
+  volume    String
+  quantity  Int
+  price     Float
+}
+
+model ContactMessage {
+  id        String   @id @default(uuid())
+  createdAt DateTime @default(now())
+  name      String
+  email     String
+  subject   String
+  message   String
+}
+

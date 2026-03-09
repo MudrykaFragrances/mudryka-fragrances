@@ -1,0 +1,172 @@
+.main {
+    padding: 100px 0;
+    min-height: 80vh;
+    background-color: #0c0c0c;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 3rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid rgba(197, 161, 93, 0.2);
+}
+
+.title {
+    font-family: var(--font-serif);
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+}
+
+.logoutBtn {
+    background: transparent;
+    color: var(--text-muted);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 0.9rem;
+}
+
+.logoutBtn:hover {
+    color: white;
+    border-color: white;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+.card h2 {
+    font-family: var(--font-serif);
+    color: white;
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.infoRow {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.2rem;
+}
+
+.label {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.3rem;
+}
+
+.value {
+    color: white;
+    font-size: 1.05rem;
+}
+
+.orderList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.orderItem {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(197, 161, 93, 0.1);
+    border-radius: 4px;
+    padding: 1.5rem;
+}
+
+.orderHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.orderDate {
+    color: var(--text-secondary);
+    font-family: monospace;
+}
+
+.orderProducts {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.product {
+    color: white;
+    font-size: 0.95rem;
+}
+
+.orderTotal {
+    text-align: right;
+    font-weight: 600;
+    color: var(--gold);
+    font-size: 1.1rem;
+}
+
+.empty {
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+/* Status colors (reused from admin) */
+.status {
+    padding: 0.3rem 0.8rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.statusPENDING {
+    background: rgba(255, 193, 7, 0.1);
+    color: #ffc107;
+}
+
+.statusPROCESSING {
+    background: rgba(23, 162, 184, 0.1);
+    color: #17a2b8;
+}
+
+.statusSHIPPED {
+    background: rgba(0, 123, 255, 0.1);
+    color: #007bff;
+}
+
+.statusDELIVERED {
+    background: rgba(40, 167, 69, 0.1);
+    color: #28a745;
+}
+
+.statusCANCELLED {
+    background: rgba(220, 53, 69, 0.1);
+    color: #dc3545;
+}

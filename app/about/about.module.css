@@ -1,0 +1,281 @@
+.main {
+    padding-top: 80px;
+}
+
+.hero {
+    padding: 80px 0 60px;
+    text-align: center;
+    position: relative;
+    border-bottom: 1px solid rgba(201, 169, 110, 0.1);
+}
+
+.heroBg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 0%, rgba(201, 169, 110, 0.06), transparent 60%);
+}
+
+.heroContent {
+    position: relative;
+    z-index: 1;
+}
+
+.heroDesc {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    line-height: 2;
+    max-width: 560px;
+    margin: 0 auto;
+}
+
+.br {
+    display: block;
+}
+
+/* Story */
+.storySection {
+    padding-top: 80px;
+}
+
+.storyGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+}
+
+.p {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    line-height: 1.9;
+    margin-bottom: 1.25rem;
+    letter-spacing: 0.02em;
+}
+
+.visualFrame {
+    border: 1px solid rgba(201, 169, 110, 0.2);
+    aspect-ratio: 3/4;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #100d09, #0a0806);
+}
+
+.frameInner {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem;
+    text-align: center;
+    gap: 1.5rem;
+}
+
+.frameOrb {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201, 169, 110, 0.08), transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.quote {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    font-style: italic;
+    color: var(--cream);
+    line-height: 1.5;
+    position: relative;
+    z-index: 1;
+}
+
+.quoteAuthor {
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-style: normal;
+    position: relative;
+    z-index: 1;
+}
+
+/* Timeline */
+.timelineSection {
+    padding: 100px 0;
+    position: relative;
+}
+
+.timelineBg {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 50%, rgba(201, 169, 110, 0.03), transparent 60%);
+}
+
+.timelineHeader {
+    text-align: center;
+    margin-bottom: 5rem;
+    position: relative;
+    z-index: 1;
+}
+
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(180deg, transparent, rgba(201, 169, 110, 0.3) 20%, rgba(201, 169, 110, 0.3) 80%, transparent);
+}
+
+.milestone {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    margin-bottom: 4rem;
+    position: relative;
+}
+
+.milestoneLeft {
+    flex-direction: row;
+    padding-right: 50%;
+}
+
+.milestoneRight {
+    flex-direction: row-reverse;
+    padding-left: 50%;
+}
+
+.milestoneContent {
+    flex: 1;
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    padding: 1.75rem;
+    transition: border-color 0.3s ease;
+}
+
+.milestoneContent:hover {
+    border-color: rgba(201, 169, 110, 0.25);
+}
+
+.milestoneYear {
+    font-family: var(--font-serif);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.milestoneTitle {
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    color: var(--cream);
+    margin-bottom: 0.5rem;
+    font-weight: 400;
+}
+
+.milestoneDesc {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.milestoneDot {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--gold);
+    border: 2px solid var(--bg-primary);
+    box-shadow: 0 0 12px rgba(201, 169, 110, 0.5);
+}
+
+/* Values */
+.valuesSection {
+    background: transparent;
+}
+
+.valuesHeader {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.valuesGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.valueCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-subtle);
+    padding: 2.5rem;
+    transition: all 0.3s ease;
+}
+
+.valueCard:hover {
+    border-color: rgba(201, 169, 110, 0.25);
+    transform: translateY(-3px);
+}
+
+.valueIcon {
+    display: block;
+    font-size: 1.2rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.valueTitle {
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    color: var(--cream);
+    margin-bottom: 0.75rem;
+    font-weight: 400;
+}
+
+.valueDesc {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+    .storyGrid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .timeline::before {
+        left: 20px;
+    }
+
+    .milestoneLeft,
+    .milestoneRight {
+        flex-direction: column;
+        padding: 0;
+        padding-left: 50px;
+    }
+
+    .milestoneDot {
+        left: 20px;
+    }
+
+    .valuesGrid {
+        grid-template-columns: 1fr;
+    }
+}

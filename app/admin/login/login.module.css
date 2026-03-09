@@ -1,0 +1,121 @@
+.main {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #050505;
+    /* Deep rich black */
+    position: relative;
+    overflow: hidden;
+    padding: 2rem;
+}
+
+.ambientGlow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60vw;
+    height: 60vw;
+    background: radial-gradient(circle, rgba(197, 161, 93, 0.05) 0%, transparent 60%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.loginCard {
+    background: rgba(15, 15, 15, 0.8);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(197, 161, 93, 0.2);
+    padding: 3rem;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 420px;
+    z-index: 1;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.6);
+}
+
+.brand {
+    text-align: center;
+    margin-bottom: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.brandName {
+    font-family: var(--font-serif);
+    font-size: 2rem;
+    color: var(--gold);
+    letter-spacing: 0.1em;
+}
+
+.brandSubtitle {
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.inputGroup label {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    letter-spacing: 0.05em;
+}
+
+.inputGroup input {
+    background: rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 1rem;
+    color: white;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+.inputGroup input:focus {
+    outline: none;
+    border-color: var(--gold);
+    background: rgba(197, 161, 93, 0.05);
+}
+
+.errorMessage {
+    background: rgba(220, 53, 69, 0.1);
+    color: #ff6b6b;
+    padding: 1rem;
+    border: 1px solid rgba(220, 53, 69, 0.3);
+    border-radius: 2px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.submitBtn {
+    margin-top: 1rem;
+    width: 100%;
+    padding: 1.2rem;
+}
+
+.submitBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.helperText {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    line-height: 1.5;
+}

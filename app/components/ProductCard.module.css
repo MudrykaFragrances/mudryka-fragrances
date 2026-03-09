@@ -1,0 +1,208 @@
+.cardLink {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    height: 100%;
+}
+
+.card {
+    background: #111;
+    border: 1px solid rgba(197, 161, 93, 0.1);
+    display: flex;
+    flex-direction: column;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+}
+
+.card:hover {
+    border-color: rgba(197, 161, 93, 0.4);
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+.visualArea {
+    height: 320px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+}
+
+.visualArea::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent 0%, rgba(0, 0, 0, 0.4) 100%);
+    pointer-events: none;
+}
+
+.badge {
+    position: absolute;
+    top: 1.5rem;
+    left: 1.5rem;
+    background: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    color: var(--gold);
+    padding: 0.4rem 0.8rem;
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    border: 1px solid rgba(197, 161, 93, 0.3);
+    z-index: 10;
+}
+
+/* Bottle Silhouette */
+.bottleSilouhette {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.hovered {
+    transform: scale(1.05) translateY(-5px);
+}
+
+.bottleCap {
+    width: 24px;
+    height: 20px;
+    background: linear-gradient(90deg, #c9a96e, #fcd581, #c9a96e);
+    border-radius: 2px 2px 0 0;
+    z-index: 2;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.bottleBody {
+    width: 80px;
+    height: 110px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: none;
+    border-radius: 0 0 4px 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.bottleLabel {
+    width: 85%;
+    background: #000;
+    border: 1px solid var(--gold);
+    padding: 1rem 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.labelBrand {
+    font-size: 0.35rem;
+    letter-spacing: 0.2em;
+    color: var(--gold);
+    margin-bottom: 0.4rem;
+}
+
+.labelName {
+    font-family: var(--font-serif);
+    font-size: 0.75rem;
+    color: white;
+    margin-bottom: 0.4rem;
+    line-height: 1.2;
+    padding: 0 2px;
+}
+
+.labelVolume {
+    font-size: 0.3rem;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* Quick Add button */
+.quickAdd {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+    transform: translateY(100%);
+    transition: transform 0.4s ease;
+    display: flex;
+    justify-content: center;
+    z-index: 20;
+}
+
+.showQuickAdd {
+    transform: translateY(0);
+}
+
+.addBtn {
+    width: 100%;
+    background: var(--gold);
+    color: black;
+    border: none;
+    padding: 0.8rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.addBtn:hover {
+    background: #d4af37;
+    box-shadow: 0 0 20px rgba(197, 161, 93, 0.4);
+}
+
+.added {
+    background: #28a745 !important;
+    color: white !important;
+}
+
+/* Details Area */
+.detailsArea {
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.category {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+    opacity: 0.8;
+}
+
+.name {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    color: white;
+    margin-bottom: 0.4rem;
+}
+
+.subtitle {
+    font-size: 0.8rem;
+    font-style: italic;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    line-height: 1.4;
+}
+
+.price {
+    font-size: 1.25rem;
+    color: var(--gold);
+    font-weight: 500;
+}
