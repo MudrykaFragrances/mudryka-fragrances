@@ -5,12 +5,7 @@ import styles from './product.module.css';
 import Link from 'next/link';
 import { Product } from '../../data/products';
 
-export async function generateStaticParams() {
-    const dbProducts = await prisma.product.findMany({ select: { id: true } });
-    return dbProducts.map((product) => ({
-        slug: product.id,
-    }));
-}
+export const dynamic = 'force-dynamic';
 
 export default async function ProductPage({ params }: { params: Promise<{ slug: string }> }) {
     const { slug } = await params;
